@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Raj Bansiwal Mangrol</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial,sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#f4f8ff;
+  color:#172033;
+}
+
+header{
+  background:#0759c8;
+  color:white;
+  padding:15px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:sticky;
+  top:0;
+  z-index:1000;
+}
+
+.logo{
+  font-size:23px;
+  font-weight:bold;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 8px;
+  font-size:15px;
+}
+
+.hero{
+  min-height:85vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+  background:linear-gradient(135deg,#0759c8,#1597ff);
+  color:white;
+}
+
+.hero h1{
+  font-size:48px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:20px;
+  margin:10px 0;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:13px 25px;
+  background:white;
+  color:#0759c8;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+section{
+  padding:65px 7%;
+}
+
+.title{
+  text-align:center;
+  color:#0759c8;
+  margin-bottom:35px;
+  font-size:30px;
+}
+
+.about{
+  max-width:900px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  box-shadow:0 5px 25px #00000012;
+  text-align:center;
+  line-height:1.8;
+}
+
+.cards{
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+}
+
+.card{
+  background:white;
+  padding:28px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 5px 25px #00000012;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.icon{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  color:#0759c8;
+  margin-bottom:12px;
+}
+
+.record{
+  max-width:1000px;
+  margin:auto;
+  overflow-x:auto;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+th,td{
+  padding:14px;
+  border-bottom:1px solid #ddd;
+  text-align:center;
+}
+
+th{
+  background:#0759c8;
+  color:white;
+}
+
+.contact{
+  max-width:700px;
+  margin:auto;
+  background:white;
+  padding:30px;
+  border-radius:18px;
+  text-align:center;
+  box-shadow:0 5px 25px #00000012;
+}
+
+.contact p{
+  margin:14px;
+  font-size:18px;
+}
+
+.whatsapp{
+  display:inline-block;
+  margin-top:15px;
+  background:#128c7e;
+  color:white;
+  padding:13px 24px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+footer{
+  background:#063d8d;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+@media(max-width:700px){
+
+  header{
+    flex-direction:column;
+    gap:12px;
+  }
+
+  nav{
+    text-align:center;
+    line-height:2;
+  }
+
+  nav a{
+    margin:4px;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+
+  .hero p{
+    font-size:17px;
+  }
+
+  section{
+    padding:45px 5%;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+Raj Bansiwal
+</div>
+
+<nav>
+<a href="#home">होम</a>
+<a href="#about">मेरे बारे में</a>
+<a href="#services">सेवाएँ</a>
+<a href="#education">पढ़ाई</a>
+<a href="#record">रिकॉर्ड</a>
+<a href="#contact">संपर्क</a>
+</nav>
+
+</header>
+
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Raj Bansiwal</h1>
+
+<p>Raj Bansiwal Mangrol</p>
+
+<p>ई-मित्र • टेंट हाउस • डिजिटल सेवाएँ</p>
+
+<a class="btn" href="#services">
+हमारी सेवाएँ देखें
+</a>
+
+</div>
+
+</section>
+
+
+<section id="about">
+
+<h2 class="title">मेरे बारे में</h2>
+
+<div class="about">
+
+<h2>Raj Bansiwal</h2>
+
+<p>
+मेरा नाम Raj Bansiwal है। मैं मांगरोल में
+ई-मित्र एवं टेंट हाउस से जुड़ी सेवाएँ प्रदान करता हूँ।
+</p>
+
+<p>
+मैंने 12वीं की पढ़ाई पूरी की है और ITI तथा
+कंप्यूटर कोर्स भी किया है।
+</p>
+
+<p>
+PM विश्वकर्मा योजना से संबंधित जानकारी और
+सेवाओं के लिए भी सहायता उपलब्ध कराई जा सकती है।
+</p>
+
+</div>
+
+</section>
+
+
+<section id="services">
+
+<h2 class="title">मेरी सेवाएँ</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">💻</div>
+
+<h3>ई-मित्र</h3>
+
+<p>
+ऑनलाइन सरकारी एवं डिजिटल सेवाओं के लिए सहायता।
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">⛺</div>
+
+<h3>टेंट हाउस</h3>
+
+<p>
+कार्यक्रम, शादी एवं अन्य आयोजनों के लिए टेंट की सुविधा।
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🖥️</div>
+
+<h3>कंप्यूटर सेवाएँ</h3>
+
+<p>
+कंप्यूटर एवं ऑनलाइन कार्यों से संबंधित सेवाएँ।
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="icon">🛠️</div>
+
+<h3>PM विश्वकर्मा</h3>
+
+<p>
+PM विश्वकर्मा से संबंधित जानकारी एवं सहायता।
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="education">
+
+<h2 class="title">मेरी पढ़ाई एवं कोर्स</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🎓</div>
+<h3>12वीं</h3>
+<p>12वीं कक्षा उत्तीर्ण</p>
+</div>
+
+<div class="card">
+<div class="icon">🔧</div>
+<h3>ITI</h3>
+<p>ITI का प्रशिक्षण पूरा किया</p>
+</div>
+
+<div class="card">
+<div class="icon">💻</div>
+<h3>Computer Course</h3>
+<p>कंप्यूटर कोर्स किया है</p>
+</div>
+
+<div class="card">
+<div class="icon">🛠️</div>
+<h3>PM विश्वकर्मा</h3>
+<p>PM विश्वकर्मा से संबंधित जानकारी</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="record">
+
+<h2 class="title">मेरा रिकॉर्ड</h2>
+
+<div class="record">
+
+<table>
+
+<tr>
+<th>क्रमांक</th>
+<th>रिकॉर्ड</th>
+<th>स्थिति</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>ई-मित्र</td>
+<td>सक्रिय</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>टेंट हाउस</td>
+<td>सक्रिय</td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>कंप्यूटर कोर्स</td>
+<td>पूरा</td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>ITI</td>
+<td>पूरा</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="title">संपर्क करें</h2>
+
+<div class="contact">
+
+<p>👤 <b>नाम:</b> Raj Bansiwal</p>
+
+<p>📍 <b>स्थान:</b> मांगरोल, SBI बैंक के सामने</p>
+
+<p>📞 <b>मोबाइल:</b> 6375696833</p>
+
+<a class="whatsapp"
+href="https://wa.me/916375696833"
+target="_blank">
+WhatsApp पर संपर्क करें
+</a>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Raj Bansiwal Mangrol</p>
+
+<p>सभी अधिकार सुरक्षित</p>
+
+</footer>
+
+</body>
+</html>
